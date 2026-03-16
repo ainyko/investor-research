@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-03-16T08:55:19.408163",
+  "params": {
+    "max_stocks": 8,
+    "min_stocks": 3,
+    "max_single_weight": 0.25,
+    "min_single_weight": 0.05,
+    "risk_free_rate": 0.03,
+    "stop_loss": 0.08,
+    "take_profit": 0.2
+  },
+  "market_status": {
+    "status": "cautious",
+    "risk_level": "medium",
+    "zt_count": 0
+  },
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "600519.SH",
+        "weight": 0.239,
+        "factor_score": 0.643,
+        "risk_level": "low",
+        "stop_loss": 1300.55,
+        "take_profit": 1696.37,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "000858.SZ",
+        "weight": 0.236,
+        "factor_score": 0.635,
+        "risk_level": "low",
+        "stop_loss": 94.71,
+        "take_profit": 123.54,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "600900.SH",
+        "weight": 0.192,
+        "factor_score": 0.531,
+        "risk_level": "low",
+        "stop_loss": 25.23,
+        "take_profit": 32.9,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "601888.SH",
+        "weight": 0.176,
+        "factor_score": 0.491,
+        "risk_level": "low",
+        "stop_loss": 67.43,
+        "take_profit": 87.95,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "000333.SZ",
+        "weight": 0.157,
+        "factor_score": 0.446,
+        "risk_level": "low",
+        "stop_loss": 70.71,
+        "take_profit": 92.23,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      }
+    ],
+    "weights": {
+      "600519.SH": 0.239,
+      "000858.SZ": 0.236,
+      "600900.SH": 0.192,
+      "601888.SH": 0.176,
+      "000333.SZ": 0.157
+    },
+    "summary": {
+      "total_stocks": 5,
+      "top_weight": 0.239,
+      "avg_factor_score": 0.5492000000000001
+    },
+    "rebalance": []
+  }
+}

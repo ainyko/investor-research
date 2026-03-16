@@ -1,0 +1,5 @@
+name: investor-research
+version: 1.0.0
+description: A股智能量化投研分析系统
+entry: run.py
+language: python

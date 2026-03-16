@@ -1,0 +1,130 @@
+{
+  "timestamp": "2026-03-16T08:55:19.395144",
+  "market_event": {
+    "status": "cautious",
+    "risk_level": "medium",
+    "zt_count": 0
+  },
+  "stocks": {
+    "000001.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.007,
+        "trend": "upward",
+        "price_range": [
+          10.76,
+          10.94
+        ]
+      },
+      "impact_score": -0.12
+    },
+    "600519.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.006,
+        "trend": "upward",
+        "price_range": [
+          1392.0,
+          1413.64
+        ]
+      },
+      "impact_score": -0.045
+    },
+    "600036.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.009,
+        "trend": "upward",
+        "price_range": [
+          38.79,
+          39.76
+        ]
+      },
+      "impact_score": -0.103
+    },
+    "000858.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.005,
+        "trend": "upward",
+        "price_range": [
+          101.52,
+          102.95
+        ]
+      },
+      "impact_score": -0.048
+    },
+    "601318.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.009,
+        "trend": "downward",
+        "price_range": [
+          61.2,
+          62.55
+        ]
+      },
+      "impact_score": -0.123
+    },
+    "000333.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.011,
+        "trend": "downward",
+        "price_range": [
+          75.41,
+          77.4
+        ]
+      },
+      "impact_score": -0.103
+    },
+    "600900.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.005,
+        "trend": "upward",
+        "price_range": [
+          27.15,
+          27.5
+        ]
+      },
+      "impact_score": -0.079
+    },
+    "601888.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.012,
+        "trend": "downward",
+        "price_range": [
+          73.29,
+          75.4
+        ]
+      },
+      "impact_score": -0.089
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "timestamp": "2026-03-16T08:55:19.391331",
+  "stocks": {
+    "000001.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.539,
+        "quality": 0.22,
+        "risk": 0.5
+      },
+      "comprehensive_score": 0.394
+    },
+    "600519.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.53,
+        "quality": 1.0,
+        "risk": 0.867
+      },
+      "comprehensive_score": 0.643
+    },
+    "600036.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.563,
+        "quality": 0.413,
+        "risk": 0.5
+      },
+      "comprehensive_score": 0.446
+    },
+    "000858.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.535,
+        "quality": 0.994,
+        "risk": 0.817
+      },
+      "comprehensive_score": 0.635
+    },
+    "601318.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.492,
+        "quality": 0.194,
+        "risk": 0.5
+      },
+      "comprehensive_score": 0.381
+    },
+    "000333.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.548,
+        "quality": 0.381,
+        "risk": 0.569
+      },
+      "comprehensive_score": 0.446
+    },
+    "600900.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.52,
+        "quality": 0.682,
+        "risk": 0.659
+      },
+      "comprehensive_score": 0.531
+    },
+    "601888.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.44,
+        "quality": 0.481,
+        "risk": 0.808
+      },
+      "comprehensive_score": 0.491
+    }
+  },
+  "ranking": {
+    "600519.SH": {
+      "rank": 1,
+      "score": 0.643,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.53,
+        "quality": 1.0,
+        "risk": 0.867
+      }
+    },
+    "000858.SZ": {
+      "rank": 2,
+      "score": 0.635,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.535,
+        "quality": 0.994,
+        "risk": 0.817
+      }
+    },
+    "600900.SH": {
+      "rank": 3,
+      "score": 0.531,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.52,
+        "quality": 0.682,
+        "risk": 0.659
+      }
+    },
+    "601888.SH": {
+      "rank": 4,
+      "score": 0.491,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.44,
+        "quality": 0.481,
+        "risk": 0.808
+      }
+    },
+    "600036.SH": {
+      "rank": 5,
+      "score": 0.446,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.563,
+        "quality": 0.413,
+        "risk": 0.5
+      }
+    },
+    "000333.SZ": {
+      "rank": 6,
+      "score": 0.446,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.548,
+        "quality": 0.381,
+        "risk": 0.569
+      }
+    },
+    "000001.SZ": {
+      "rank": 7,
+      "score": 0.394,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.539,
+        "quality": 0.22,
+        "risk": 0.5
+      }
+    },
+    "601318.SH": {
+      "rank": 8,
+      "score": 0.381,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.492,
+        "quality": 0.194,
+        "risk": 0.5
+      }
+    }
+  }
+}
