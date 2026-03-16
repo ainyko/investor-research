@@ -10,3 +10,10 @@ build/
 .DS_Store
 .idea/
 .vscode/
+
+# 敏感文件
+.env
+*.pem
+*.key
+secrets/
+credentials/

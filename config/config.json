@@ -2,7 +2,7 @@
   "name": "A股智能投研分析系统",
   "version": "1.0.0",
   "description": "A股智能量化投研分析系统 - 覆盖数据抓取到报告生成全流程",
-  "TUSHARE_TOKEN": "f4e99288fa8bae1306d4ee34659562d300af2c477dce284cae71fef6",
+  "TUSHARE_TOKEN": "YOUR_TOKEN_HERE",
   "stock_pool": [
     "688981.SH",
     "688048.SH",
