@@ -1,0 +1,593 @@
+{
+  "timestamp": "2026-03-17T08:55:40.776619",
+  "market_event": {
+    "status": "cautious",
+    "risk_level": "medium",
+    "zt_count": 0
+  },
+  "stocks": {
+    "688981.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "688048.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300750.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300274.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "002648.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600438.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "002466.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "603799.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600938.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600309.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600031.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300124.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300450.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000338.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000858.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000568.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600887.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "603288.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601888.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "1888.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000895.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "6862.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "2020.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000333.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300015.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "603259.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600276.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300760.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "300573.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "688271.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "00700.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "89988.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "002236.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "002129.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "688111.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "1810.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "03690.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601318.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601166.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600036.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600048.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000002.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "0388.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601225.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "000983.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "00883.HK": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601088.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601899.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600941.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601728.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "600900.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "002714.SZ": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    },
+    "601921.SH": {
+      "news_impact": {
+        "impact_score": 0,
+        "major_events": []
+      },
+      "price_volatility": {
+        "volatility": 0.5,
+        "trend": "neutral"
+      },
+      "impact_score": -0.088
+    }
+  }
+}

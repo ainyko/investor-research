@@ -13,6 +13,7 @@ build/
 
 # 敏感文件
 .env
+config/env
 *.pem
 *.key
 secrets/

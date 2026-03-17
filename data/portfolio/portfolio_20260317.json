@@ -1,0 +1,225 @@
+{
+  "timestamp": "2026-03-17T08:55:40.796364",
+  "params": {
+    "max_stocks": 8,
+    "min_stocks": 3,
+    "max_single_weight": 0.25,
+    "min_single_weight": 0.05,
+    "risk_free_rate": 0.03,
+    "stop_loss": 0.08,
+    "take_profit": 0.2
+  },
+  "market_status": {
+    "status": "cautious",
+    "risk_level": "medium",
+    "zt_count": 0
+  },
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "688981.SH",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "688048.SH",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "300750.SZ",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "300274.SZ",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "002648.SZ",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "600438.SH",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "002466.SZ",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      },
+      {
+        "symbol": "603799.SH",
+        "weight": 0.125,
+        "factor_score": 0.408,
+        "risk_level": "low",
+        "stop_loss": 0,
+        "take_profit": 0,
+        "issues": [],
+        "warnings": [
+          "日成交额低于 0.1亿"
+        ]
+      }
+    ],
+    "weights": {
+      "688981.SH": 0.125,
+      "688048.SH": 0.125,
+      "300750.SZ": 0.125,
+      "300274.SZ": 0.125,
+      "002648.SZ": 0.125,
+      "600438.SH": 0.125,
+      "002466.SZ": 0.125,
+      "603799.SH": 0.125
+    },
+    "summary": {
+      "total_stocks": 8,
+      "top_weight": 0.125,
+      "avg_factor_score": 0.408
+    },
+    "rebalance": [
+      {
+        "symbol": "600519.SH",
+        "action": "卖出",
+        "old_weight": 0.239,
+        "new_weight": 0,
+        "change": -0.239
+      },
+      {
+        "symbol": "000858.SZ",
+        "action": "卖出",
+        "old_weight": 0.236,
+        "new_weight": 0,
+        "change": -0.236
+      },
+      {
+        "symbol": "600900.SH",
+        "action": "卖出",
+        "old_weight": 0.192,
+        "new_weight": 0,
+        "change": -0.192
+      },
+      {
+        "symbol": "601888.SH",
+        "action": "卖出",
+        "old_weight": 0.176,
+        "new_weight": 0,
+        "change": -0.176
+      },
+      {
+        "symbol": "000333.SZ",
+        "action": "卖出",
+        "old_weight": 0.157,
+        "new_weight": 0,
+        "change": -0.157
+      },
+      {
+        "symbol": "688981.SH",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "002648.SZ",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "600438.SH",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "688048.SH",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "300274.SZ",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "300750.SZ",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "002466.SZ",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      },
+      {
+        "symbol": "603799.SH",
+        "action": "买入",
+        "old_weight": 0,
+        "new_weight": 0.125,
+        "change": 0.125
+      }
+    ]
+  }
+}

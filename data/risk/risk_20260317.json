@@ -1,0 +1,544 @@
+{
+  "timestamp": "2026-03-17T08:55:40.787077",
+  "params": {
+    "max_drawdown": 0.2,
+    "max_volatility": 0.3,
+    "max_concentration": 0.3,
+    "min_liquidity": 10000000,
+    "stop_loss": 0.08,
+    "take_profit": 0.2
+  },
+  "stocks": {
+    "688981.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "688048.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300750.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300274.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "002648.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600438.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "002466.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "603799.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600938.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600309.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600031.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300124.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300450.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000338.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000858.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000568.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600887.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "603288.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601888.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "1888.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000895.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "6862.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "2020.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000333.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300015.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "603259.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600276.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300760.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "300573.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "688271.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "00700.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "89988.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "002236.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "002129.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "688111.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "1810.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "03690.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601318.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601166.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600036.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600048.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000002.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "0388.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601225.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "000983.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "00883.HK": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601088.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601899.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600941.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601728.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "600900.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "002714.SZ": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    },
+    "601921.SH": {
+      "max_drawdown": 0,
+      "volatility": 0,
+      "liquidity_ok": false,
+      "issues": [],
+      "warnings": [
+        "日成交额低于 0.1亿"
+      ],
+      "risk_score": 0.1
+    }
+  },
+  "alerts": []
+}

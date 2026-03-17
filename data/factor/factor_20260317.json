@@ -1,0 +1,1120 @@
+{
+  "timestamp": "2026-03-17T08:55:40.766270",
+  "stocks": {
+    "688981.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "688048.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300750.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300274.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "002648.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600438.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "002466.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "603799.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600938.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600309.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600031.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300124.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300450.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000338.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000858.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000568.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600887.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "603288.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601888.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "1888.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000895.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "6862.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "2020.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000333.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300015.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "603259.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600276.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300760.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "300573.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "688271.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "00700.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "89988.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "002236.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "002129.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "688111.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "1810.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "03690.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601318.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601166.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600036.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600048.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000002.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "0388.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601225.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "000983.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "00883.HK": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601088.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601899.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600941.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601728.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "600900.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "002714.SZ": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    },
+    "601921.SH": {
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      },
+      "comprehensive_score": 0.408
+    }
+  },
+  "ranking": {
+    "688981.SH": {
+      "rank": 1,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "688048.SH": {
+      "rank": 2,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300750.SZ": {
+      "rank": 3,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300274.SZ": {
+      "rank": 4,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "002648.SZ": {
+      "rank": 5,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600438.SH": {
+      "rank": 6,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "002466.SZ": {
+      "rank": 7,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "603799.SH": {
+      "rank": 8,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600938.SH": {
+      "rank": 9,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600309.SH": {
+      "rank": 10,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600031.SH": {
+      "rank": 11,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300124.SZ": {
+      "rank": 12,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300450.SZ": {
+      "rank": 13,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000338.SZ": {
+      "rank": 14,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000858.SZ": {
+      "rank": 15,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000568.SZ": {
+      "rank": 16,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600887.SH": {
+      "rank": 17,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "603288.SH": {
+      "rank": 18,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601888.SH": {
+      "rank": 19,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "1888.HK": {
+      "rank": 20,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000895.SZ": {
+      "rank": 21,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "6862.HK": {
+      "rank": 22,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "2020.HK": {
+      "rank": 23,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000333.SZ": {
+      "rank": 24,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300015.SZ": {
+      "rank": 25,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "603259.SH": {
+      "rank": 26,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600276.SH": {
+      "rank": 27,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300760.SZ": {
+      "rank": 28,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "300573.SZ": {
+      "rank": 29,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "688271.SH": {
+      "rank": 30,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "00700.HK": {
+      "rank": 31,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "89988.HK": {
+      "rank": 32,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "002236.SZ": {
+      "rank": 33,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "002129.SZ": {
+      "rank": 34,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "688111.SH": {
+      "rank": 35,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "1810.HK": {
+      "rank": 36,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "03690.HK": {
+      "rank": 37,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601318.SH": {
+      "rank": 38,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601166.SH": {
+      "rank": 39,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600036.SH": {
+      "rank": 40,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600048.SH": {
+      "rank": 41,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000002.SZ": {
+      "rank": 42,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "0388.HK": {
+      "rank": 43,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601225.SH": {
+      "rank": 44,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "000983.SZ": {
+      "rank": 45,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "00883.HK": {
+      "rank": 46,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601088.SH": {
+      "rank": 47,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601899.SH": {
+      "rank": 48,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600941.SH": {
+      "rank": 49,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601728.SH": {
+      "rank": 50,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "600900.SH": {
+      "rank": 51,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "002714.SZ": {
+      "rank": 52,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    },
+    "601921.SH": {
+      "rank": 53,
+      "score": 0.408,
+      "factors": {
+        "value": 0.5,
+        "growth": 0.333,
+        "momentum": 0.5,
+        "quality": 0.0,
+        "risk": 1.0
+      }
+    }
+  }
+}
