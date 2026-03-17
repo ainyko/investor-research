@@ -23,10 +23,11 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # 基础路径配置
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 CONFIG_DIR = BASE_DIR / "config"
-DOCS_DIR = BASE_DIR.parent / "docs"  # 股票池文件所在目录
+# 股票池文件在 workspace-investor/docs 目录
+DOCS_DIR = (BASE_DIR / ".." / "docs").resolve()
 
 # 确保目录存在
 for d in ['market', 'fundamental', 'sentiment', 'factor', 'event', 'risk', 'portfolio']:
@@ -34,19 +35,32 @@ for d in ['market', 'fundamental', 'sentiment', 'factor', 'event', 'risk', 'port
 
 
 def load_stock_pool_from_md():
-    """从股票池.md自动提取股票代码"""
+    """从股票池.md自动提取股票代码和名称"""
     stock_pool_file = DOCS_DIR / "股票池.md"
     if not stock_pool_file.exists():
         logger.warning(f"股票池文件不存在: {stock_pool_file}")
-        return []
+        return [], {}
     
     stocks = []
+    stock_names = {}  # 代码 -> 名称映射
+    
     with open(stock_pool_file, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    # 匹配股票代码：6位数字 + .SH/.SZ/.HK 或 5位数字 + .HK
-    pattern = r'(\d{6}\.(?:SH|SZ|HK)|\d{5}\.HK)'
-    codes = re.findall(pattern, content)
+    # 匹配表格行: | 股票名称 | 股票代码 | ...
+    # 股票代码: 6位数字 + .SH/.SZ/.HK 或 5位数字 + .HK
+    code_pattern = r'(\d{6}\.(?:SH|SZ|HK)|\d{5}\.HK)'
+    name_pattern = r'\|\s*([^|\n]+?)\s*\|\s*(\d{6}\.(?:SH|SZ|HK)|\d{5}\.HK)\s*\|'
+    
+    # 提取 股票名称 -> 股票代码 的映射
+    for match in re.finditer(name_pattern, content):
+        name = match.group(1).strip()
+        code = match.group(2).strip()
+        if code not in stock_names:
+            stock_names[code] = name
+    
+    # 匹配所有股票代码
+    codes = re.findall(code_pattern, content)
     
     # 去重保持顺序
     seen = set()
@@ -56,7 +70,7 @@ def load_stock_pool_from_md():
             stocks.append(code)
     
     logger.info(f"📋 从股票池.md加载了 {len(stocks)} 只股票")
-    return stocks
+    return stocks, stock_names
 
 
 def load_config():
@@ -67,9 +81,10 @@ def load_config():
             config = json.load(f)
         
         # 自动从股票池.md更新stock_pool
-        md_stocks = load_stock_pool_from_md()
+        md_stocks, stock_names = load_stock_pool_from_md()
         if md_stocks:
             config['stock_pool'] = md_stocks
+            config['stock_names'] = stock_names  # 保存股票名称映射
             logger.info(f"✅ stock_pool 已自动更新为 {len(md_stocks)} 只股票")
         
         return config

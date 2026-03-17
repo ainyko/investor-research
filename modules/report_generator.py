@@ -148,27 +148,32 @@ def generate_market_section(data):
     return content
 
 
-def generate_factor_section(data):
+def generate_factor_section(data, stock_names=None):
     """生成因子评分"""
+    if stock_names is None:
+        stock_names = {}
     factor = data.get('factor', {})
     ranking = factor.get('ranking', {})
     
     content = "## 🎯 因子评分排名\n\n"
     
     if ranking:
-        content += "| 排名 | 股票代码 | 综合得分 | 价值 | 成长 | 动量 | 质量 | 风险 |\n"
-        content += "|------|---------|---------|------|------|------|------|------|\n"
+        content += "| 排名 | 股票代码 | 股票名称 | 综合得分 | 价值 | 成长 | 动量 | 质量 | 风险 |\n"
+        content += "|------|---------|---------|---------|------|------|------|------|------|\n"
         
         for symbol, info in sorted(ranking.items(), key=lambda x: x[1]['rank'])[:8]:
             f = info.get('factors', {})
-            content += f"| {info['rank']} | {symbol} | {info['score']:.3f} | {f.get('value', 0):.2f} | {f.get('growth', 0):.2f} | {f.get('momentum', 0):.2f} | {f.get('quality', 0):.2f} | {f.get('risk', 0):.2f} |\n"
+            name = stock_names.get(symbol, '-')
+            content += f"| {info['rank']} | {symbol} | {name} | {info['score']:.3f} | {f.get('value', 0):.2f} | {f.get('growth', 0):.2f} | {f.get('momentum', 0):.2f} | {f.get('quality', 0):.2f} | {f.get('risk', 0):.2f} |\n"
     
     content += "\n"
     return content
 
 
-def generate_portfolio_section(data):
+def generate_portfolio_section(data, stock_names=None):
     """生成组合建议"""
+    if stock_names is None:
+        stock_names = {}
     portfolio = data.get('portfolio', {}).get('portfolio', {})
     holdings = portfolio.get('holdings', [])
     rebalance = portfolio.get('rebalance', [])
@@ -177,19 +182,21 @@ def generate_portfolio_section(data):
     
     if holdings:
         content += "### 当前持仓\n\n"
-        content += "| 股票代码 | 权重 | 因子得分 | 风险等级 | 止损价 | 止盈价 |\n"
-        content += "|---------|------|---------|---------|--------|--------|\n"
+        content += "| 股票代码 | 股票名称 | 权重 | 因子得分 | 风险等级 | 止损价 | 止盈价 |\n"
+        content += "|---------|---------|------|---------|---------|--------|--------|\n"
         
         for h in holdings:
-            content += f"| {h['symbol']} | {h['weight']:.1%} | {h['factor_score']:.3f} | {h['risk_level']} | {h.get('stop_loss', '-')} | {h.get('take_profit', '-')} |\n"
+            name = stock_names.get(h['symbol'], '-')
+            content += f"| {h['symbol']} | {name} | {h['weight']:.1%} | {h['factor_score']:.3f} | {h['risk_level']} | {h.get('stop_loss', '-')} | {h.get('take_profit', '-')} |\n"
     
     if rebalance:
         content += "\n### 调仓建议\n\n"
-        content += "| 股票代码 | 操作 | 原权重 | 新权重 | 变动 |\n"
-        content += "|---------|------|-------|-------|------|\n"
+        content += "| 股票代码 | 股票名称 | 操作 | 原权重 | 新权重 | 变动 |\n"
+        content += "|---------|---------|------|-------|-------|------|\n"
         
         for r in rebalance:
-            content += f"| {r['symbol']} | {r['action']} | {r['old_weight']:.1%} | {r['new_weight']:.1%} | {r['change']:+.1%} |\n"
+            name = stock_names.get(r['symbol'], '-')
+            content += f"| {r['symbol']} | {name} | {r['action']} | {r['old_weight']:.1%} | {r['new_weight']:.1%} | {r['change']:+.1%} |\n"
     
     content += "\n"
     return content
@@ -263,12 +270,14 @@ def markdown_to_html(markdown_content):
     return html
 
 
-def generate_markdown(config, data):
+def generate_markdown(config, data, stock_names=None):
     """生成 Markdown 报告"""
+    if stock_names is None:
+        stock_names = {}
     content = generate_header()
     content += generate_market_section(data)
-    content += generate_factor_section(data)
-    content += generate_portfolio_section(data)
+    content += generate_factor_section(data, stock_names)
+    content += generate_portfolio_section(data, stock_names)
     content += generate_risk_section(data)
     content += generate_footer()
     
@@ -311,8 +320,15 @@ def generate_pdf(markdown_content, output_path):
         return False
 
 
-def run(config, all_results=None):
-    """主函数"""
+def run(config, all_results=None, stock_names=None):
+    """主函数
+    config: 配置字典，可包含 stock_names
+    all_results: 所有模块的运行结果
+    stock_names: 股票代码到名称的映射 dict
+    """
+    # 如果没有传入 stock_names，尝试从 config 获取
+    if stock_names is None:
+        stock_names = config.get('stock_names', {})
     logger.info("开始生成分析报告...")
     
     reports_dir = Path(__file__).parent.parent / "reports"
@@ -323,7 +339,7 @@ def run(config, all_results=None):
     data = load_all_data(date_str)
     
     # 生成 Markdown
-    markdown_content = generate_markdown(config, data)
+    markdown_content = generate_markdown(config, data, stock_names)
     
     # 保存 Markdown
     md_file = reports_dir / f"report_{date_str}.md"
